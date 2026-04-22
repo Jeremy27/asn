@@ -21,14 +21,9 @@
     <priority>0.1</priority>
   </url>
   <url>
-    <loc>https://annesophienoel.fr/pages/competences.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://annesophienoel.fr/pages/droitPenal.html</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://annesophienoel.fr/pages/droitFamille.html</loc>

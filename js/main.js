@@ -1,5 +1,19 @@
 const CONSENT_KEY = 'asn-cookies-consent';
 
+// Wrappers localStorage défensifs (navigation privée Safari peut bloquer).
+function getConsent() {
+  try { return localStorage.getItem(CONSENT_KEY); }
+  catch (e) { return null; }
+}
+function setConsent(value) {
+  try { localStorage.setItem(CONSENT_KEY, value); }
+  catch (e) { /* mode privé — ignore silencieusement */ }
+}
+function clearConsent() {
+  try { localStorage.removeItem(CONSENT_KEY); }
+  catch (e) {}
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   if (typeof AOS !== 'undefined') AOS.init();
   initParallax();
@@ -15,12 +29,16 @@ function initMobileMenu() {
   if (!menuToggle || !mobileMenu) return;
 
   menuToggle.addEventListener('click', () => {
-    mobileMenu.classList.toggle('active');
+    const isOpen = mobileMenu.classList.toggle('active');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Fermer le menu' : 'Ouvrir le menu');
   });
 
   mobileMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       mobileMenu.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
     });
   });
 }
@@ -55,7 +73,7 @@ function initParallax() {
 }
 
 function initCookieBanner() {
-  if (localStorage.getItem(CONSENT_KEY)) return;
+  if (getConsent()) return;
 
   const banner = document.createElement('div');
   banner.className = 'cookie-banner';
@@ -73,13 +91,13 @@ function initCookieBanner() {
   document.body.appendChild(banner);
 
   banner.querySelector('[data-cookie-accept]').addEventListener('click', () => {
-    localStorage.setItem(CONSENT_KEY, 'accepted');
+    setConsent('accepted');
     banner.remove();
     loadMapIfPresent();
   });
 
   banner.querySelector('[data-cookie-refuse]').addEventListener('click', () => {
-    localStorage.setItem(CONSENT_KEY, 'refused');
+    setConsent('refused');
     banner.remove();
   });
 }
@@ -88,7 +106,7 @@ function initMapPlaceholder() {
   const placeholder = document.getElementById('map-placeholder');
   if (!placeholder) return;
 
-  if (localStorage.getItem(CONSENT_KEY) === 'accepted') {
+  if (getConsent() === 'accepted') {
     loadMap(placeholder);
     return;
   }
@@ -96,7 +114,7 @@ function initMapPlaceholder() {
   const btn = placeholder.querySelector('[data-load-map]');
   if (btn) {
     btn.addEventListener('click', () => {
-      localStorage.setItem(CONSENT_KEY, 'accepted');
+      setConsent('accepted');
       loadMap(placeholder);
     });
   }
@@ -124,7 +142,7 @@ function initConsentReset() {
   document.querySelectorAll('[data-cookie-reset]').forEach(el => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
-      localStorage.removeItem(CONSENT_KEY);
+      clearConsent();
       location.reload();
     });
   });

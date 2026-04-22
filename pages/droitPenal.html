@@ -21,6 +21,8 @@
 </head>
 <body class="bg-gray-950 text-white">
 
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
   <!-- Header / Navigation -->
   <header class="bg-gray-900 text-white shadow fixed w-full z-50">
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
@@ -52,6 +54,7 @@
 
   <!-- Hero Section -->
   <section class="bg-gray-900 px-6 py-16 text-center" data-aos="fade-up" data-aos-duration="1000">
+    <span id="main-content" tabindex="-1" class="sr-only">Début du contenu</span>
     <div class="max-w-3xl mx-auto">
       <h1 class="text-3xl md:text-4xl font-bold mb-4 text-white">Avocate en droit pénal au Havre</h1>
       <p class="text-lg text-gray-300">Défense rigoureuse et engagée devant toutes les juridictions pénales — de la garde à vue à l'exécution de la peine.</p>
@@ -129,24 +132,46 @@
     </div>
   </section>
 
-  <!-- Pourquoi choisir le cabinet -->
+  <!-- Lexique pénal -->
   <section class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6 text-red-500">Lexique pénal</h2>
+      <p class="text-gray-400 mb-6">Les sigles que vous rencontrerez le plus souvent dans une procédure pénale.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300 text-sm">
+        <div class="space-y-2">
+          <p><strong class="text-white">CRPC</strong> : Comparution sur Reconnaissance Préalable de Culpabilité</p>
+          <p><strong class="text-white">OPJ</strong> : Officier de Police Judiciaire</p>
+          <p><strong class="text-white">JLD</strong> : Juge des Libertés et de la Détention</p>
+          <p><strong class="text-white">JAP</strong> : Juge de l'Application des Peines</p>
+        </div>
+        <div class="space-y-2">
+          <p><strong class="text-white">TIG</strong> : Travail d'Intérêt Général</p>
+          <p><strong class="text-white">DDSE</strong> : Détention à Domicile sous Surveillance Électronique</p>
+          <p><strong class="text-white">COPJ</strong> : Convocation par Officier de Police Judiciaire</p>
+          <p><strong class="text-white">SP</strong> : Sursis Probatoire (ex-SME)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pourquoi choisir le cabinet -->
+  <section class="bg-gray-800 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
       <h2 class="text-2xl font-bold mb-6 text-center">Pourquoi choisir ce cabinet</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-gray-800 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg">
           <h3 class="text-xl font-semibold mb-2 text-red-500">Spécialisation pénale</h3>
           <p>Une pratique concentrée sur la matière pénale, toutes juridictions confondues — de la garde à vue aux assises, en instruction comme en application des peines.</p>
         </div>
-        <div class="bg-gray-800 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg">
           <h3 class="text-xl font-semibold mb-2 text-red-500">Disponibilité</h3>
           <p>Intervention en urgence 7j/7 pour les gardes à vue, déferrements et comparutions immédiates. Chaque client bénéficie d'un accompagnement personnalisé du début à la fin de la procédure.</p>
         </div>
-        <div class="bg-gray-800 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg">
           <h3 class="text-xl font-semibold mb-2 text-red-500">Ancrage local</h3>
           <p>Cabinet situé à proximité du Palais de Justice du Havre, connaissance des juridictions locales (Le Havre, Rouen), du tissu associatif et des acteurs de l'exécution des peines.</p>
         </div>
-        <div class="bg-gray-800 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg">
           <h3 class="text-xl font-semibold mb-2 text-red-500">Rigueur et stratégie</h3>
           <p>Chaque dossier est préparé avec précision : étude de la procédure, recherche de nullités, construction d'une défense cohérente. Pas de promesses inconsidérées, un engagement réel.</p>
         </div>
@@ -164,13 +189,13 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+  <footer class="bg-gray-950 text-gray-400 py-8 text-center text-sm border-t border-gray-800">
     <p>&copy; 2025 Anne-Sophie Noël - Avocate au Barreau du Havre. Tous droits réservés.</p>
-    <p class="mt-2 space-x-4">
+    <div class="mt-3 flex flex-wrap justify-center gap-x-4 gap-y-2">
       <a href="mentions-legales.html" class="hover:text-red-500 transition">Mentions légales</a>
       <a href="confidentialite.html" class="hover:text-red-500 transition">Politique de confidentialité</a>
       <a href="#" data-cookie-reset class="hover:text-red-500 transition">Gérer mes cookies</a>
-    </p>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
