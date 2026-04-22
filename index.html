@@ -10,6 +10,9 @@
   <link rel="canonical" href="https://annesophienoel.fr/">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="apple-touch-icon" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
   <link rel="manifest" href="manifest.json">
@@ -142,7 +145,10 @@
         <a href="#contact" class="nav-link hover:text-red-500 transition">Contact</a>
       </nav>
       <div class="flex items-center space-x-4">
-        <a href="tel:0652967179" class="text-sm hover:text-red-500 transition hidden md:block">06 52 96 71 79</a>
+        <a href="tel:0652967179" class="text-sm hover:text-red-500 transition hidden md:inline-flex items-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3a1 1 0 0 1 1-1h2.153a1 1 0 0 1 .986.836l.74 4.435a1 1 0 0 1-.54 1.06l-1.548.773a11.037 11.037 0 0 0 6.105 6.105l.774-1.548a1 1 0 0 1 1.059-.54l4.435.74a1 1 0 0 1 .836.986V17a1 1 0 0 1-1 1h-2C7.82 18 2 12.18 2 5V3Z"/></svg>
+          <span>06 52 96 71 79</span>
+        </a>
         <button id="menu-toggle" class="md:hidden p-2 hover:text-red-500" aria-label="Menu">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
@@ -157,12 +163,15 @@
       <a href="#honoraires" class="hover:text-red-500 transition">Honoraires</a>
       <a href="#faq" class="hover:text-red-500 transition">FAQ</a>
       <a href="#contact" class="hover:text-red-500 transition">Contact</a>
-      <a href="tel:0652967179" class="hover:text-red-500 transition">06 52 96 71 79</a>
+      <a href="tel:0652967179" class="hover:text-red-500 transition inline-flex items-center gap-2">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3a1 1 0 0 1 1-1h2.153a1 1 0 0 1 .986.836l.74 4.435a1 1 0 0 1-.54 1.06l-1.548.773a11.037 11.037 0 0 0 6.105 6.105l.774-1.548a1 1 0 0 1 1.059-.54l4.435.74a1 1 0 0 1 .836.986V17a1 1 0 0 1-1 1h-2C7.82 18 2 12.18 2 5V3Z"/></svg>
+        <span>06 52 96 71 79</span>
+      </a>
     </nav>
   </header>
 
   <!-- Hero Section with Parallax -->
-  <section id="accueil" class="parallax-section min-h-screen flex items-center justify-center px-6 py-24 text-center" data-aos="fade-up" data-aos-duration="1000">
+  <section id="accueil" class="parallax-section hero-gradient min-h-hero flex items-center justify-center px-6 py-24 text-center" data-aos="fade-up" data-aos-duration="1000">
     <div class="parallax-bg" data-parallax="0.5" style="background-image: url('img/background1.jpg');"></div>
     <div class="parallax-overlay">
       <div class="bg-black bg-opacity-70 p-8 md:p-12 rounded-xl max-w-3xl">
@@ -187,38 +196,38 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <a href="pages/droitPenal.html#garde-a-vue" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#garde-a-vue" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Garde à vue</h3>
           <p class="text-gray-300 text-sm">Assistance dès les premières heures de garde à vue. Présence lors des auditions, confrontations et interrogatoires.</p>
         </a>
 
-        <a href="pages/droitPenal.html#correctionnel" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#correctionnel" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Tribunal correctionnel</h3>
           <p class="text-gray-300 text-sm">Défense pour toutes infractions correctionnelles : vol, violences, escroquerie, stupéfiants, violences conjugales.</p>
         </a>
 
-        <a href="pages/droitPenal.html#assises" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#assises" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Cour d'assises</h3>
           <p class="text-gray-300 text-sm">Représentation et défense devant la cour d'assises pour les crimes les plus graves.</p>
         </a>
 
-        <a href="pages/droitPenal.html#instruction" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#instruction" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Instruction</h3>
           <p class="text-gray-300 text-sm">Assistance devant le juge d'instruction tout au long de la procédure : interrogatoires, confrontations, demandes d'actes.</p>
         </a>
 
-        <a href="pages/droitPenal.html#amenagement-peine" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#amenagement-peine" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Aménagement de peine</h3>
           <p class="text-gray-300 text-sm">Libération conditionnelle, DDSE (bracelet électronique), semi-liberté, placement extérieur, assignation à résidence.</p>
         </a>
 
-        <a href="pages/droitPenal.html#partie-civile" class="block bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#partie-civile" class="block bg-gray-800 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Partie civile</h3>
           <p class="text-gray-300 text-sm">Représentation des victimes pour faire valoir leurs droits, obtenir réparation du préjudice et suivre la procédure.</p>
         </a>
       </div>
       
-      <div class="mt-10 bg-gray-900 p-6 rounded-lg">
+      <div class="mt-10 bg-gray-800 p-6 rounded-lg">
         <h3 class="text-xl font-semibold mb-4 text-red-500">Lexique pénal</h3>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-300 text-sm">
           <div class="space-y-1">
@@ -239,15 +248,11 @@
       <div class="mt-10 text-center">
         <a href="pages/droitPenal.html" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">En savoir plus sur le droit pénal</a>
       </div>
-    </div>
-  </section>
 
-  <!-- DROIT DE LA FAMILLE - domaine secondaire -->
-  <section id="droit-famille" class="bg-gray-900 text-gray-100 px-6 py-12" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-bold mb-4">Autres domaines d'intervention</h2>
-      <p class="text-gray-300 mb-6 max-w-2xl mx-auto">Le cabinet intervient également en <strong>droit de la famille</strong> : divorce, séparation, autorité parentale, pensions alimentaires, successions et protection des majeurs.</p>
-      <a href="pages/droitFamille.html" class="inline-block text-red-500 hover:text-red-400 transition font-semibold">En savoir plus sur le droit de la famille →</a>
+      <p id="droit-famille" class="mt-10 text-center text-sm text-gray-400 max-w-2xl mx-auto">
+        Le cabinet intervient également en droit de la famille :
+        <a href="pages/droitFamille.html" class="text-red-500 hover:underline">en savoir plus →</a>
+      </p>
     </div>
   </section>
 
@@ -281,9 +286,10 @@
     </div>
   </section>
 
-  <!-- HONORAIRES -->
-  <section id="honoraires" class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto">
+  <!-- HONORAIRES - parallax -->
+  <section id="honoraires" class="parallax-section px-6 py-16 text-gray-100" data-aos="fade-up" data-aos-duration="1000">
+    <div class="parallax-bg" data-parallax="0.3" style="background-image: url('img/background2.jpg'); filter: brightness(0.25);"></div>
+    <div class="parallax-overlay max-w-4xl mx-auto">
       <h2 class="text-3xl font-bold mb-8 text-center">Honoraires</h2>
       
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -353,25 +359,43 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="bg-amber-50 text-gray-900 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-2 text-center">Contactez-nous</h2>
-      <p class="text-gray-600 text-center mb-10">Une question ? Besoin d'un avocat pénaliste ? N'hésitez pas à nous contacter.</p>
-      
-      <form class="space-y-6 mb-12" action="https://formsubmit.co/courel.jeremy@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="Nouveau message depuis le site - Avocat">
-        <input type="hidden" name="_next" value="https://annesophienoel.fr/merci.html">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <input type="text" name="nom" placeholder="Nom" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
-          <input type="email" name="email" placeholder="Email" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
-        </div>
-        <input type="tel" name="telephone" placeholder="Téléphone" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
-        <input type="text" name="objet" placeholder="Objet" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
-        <textarea name="message" placeholder="Votre message" rows="6" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none"></textarea>
-        <div class="text-center">
-          <button type="submit" class="bg-red-800 hover:bg-red-700 px-6 py-3 rounded-2xl text-white font-semibold transition">Envoyer</button>
-        </div>
-      </form>
+  <section id="contact" class="bg-gray-800 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold mb-2 text-center text-white">Contactez le cabinet</h2>
+      <p class="text-gray-400 text-center mb-10">Une question ? Besoin d'un avocat pénaliste ? N'hésitez pas à écrire.</p>
+
+      <div class="bg-gray-900 rounded-xl p-8 shadow-lg">
+        <form class="space-y-6" action="https://formsubmit.co/courel.jeremy@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouveau message depuis le site - Avocat">
+          <input type="hidden" name="_next" value="https://annesophienoel.fr/merci.html">
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="nom" class="sr-only">Nom</label>
+              <input id="nom" type="text" name="nom" placeholder="Nom" required class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
+            </div>
+            <div>
+              <label for="email" class="sr-only">Email</label>
+              <input id="email" type="email" name="email" placeholder="Email" required class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
+            </div>
+          </div>
+          <div>
+            <label for="telephone" class="sr-only">Téléphone</label>
+            <input id="telephone" type="tel" name="telephone" placeholder="Téléphone" class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
+          </div>
+          <div>
+            <label for="objet" class="sr-only">Objet</label>
+            <input id="objet" type="text" name="objet" placeholder="Objet" required class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none">
+          </div>
+          <div>
+            <label for="message" class="sr-only">Message</label>
+            <textarea id="message" name="message" placeholder="Votre message" rows="6" required class="p-4 rounded bg-gray-800 text-white w-full border border-gray-700 focus:border-red-500 focus:outline-none"></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="bg-red-800 hover:bg-red-700 px-6 py-3 rounded-2xl text-white font-semibold transition">Envoyer</button>
+          </div>
+        </form>
+      </div>
     </div>
   </section>
 
