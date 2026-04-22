@@ -66,6 +66,64 @@
     ]
   }
   </script>
+
+  <!-- Schema.org FAQPage pour rich snippets -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quand dois-je contacter un avocat pénaliste ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le plus tôt possible. Dès la garde à vue, vous avez droit à l'assistance d'un avocat — ses conseils lors des premières auditions peuvent déterminer la suite de la procédure. Si vous êtes convoqué par un officier de police judiciaire, par le tribunal ou par un juge d'instruction, contactez un avocat avant votre audition pour préparer votre défense."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Combien coûte un avocat pénaliste ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Les honoraires dépendent de la complexité du dossier, du temps à y consacrer et des juridictions concernées. Ils sont fixés d'un commun accord lors du premier rendez-vous et peuvent prendre la forme d'un forfait ou d'un taux horaire. Le cabinet accepte également les dossiers relevant de l'aide juridictionnelle."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Que se passe-t-il si je n'ai pas d'avocat en garde à vue ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vous pouvez légalement être auditionné sans avocat, mais c'est fortement déconseillé. Sans conseil, vous risquez de fournir des éléments qui seront ensuite retenus contre vous. Demandez systématiquement l'assistance d'un avocat dès votre placement en garde à vue — si vous n'en avez pas, un avocat commis d'office sera désigné."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Puis-je demander un aménagement de peine ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, sous conditions. Selon la durée de la peine prononcée et votre situation (emploi, logement, suivi médical, charges familiales), vous pouvez solliciter une détention à domicile sous surveillance électronique (DDSE), une semi-liberté, un placement extérieur ou une libération conditionnelle. Ces demandes se plaident devant le juge de l'application des peines et méritent une préparation rigoureuse."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Comment constituer une partie civile en tant que victime ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Si vous avez subi un préjudice du fait d'une infraction, vous pouvez vous constituer partie civile pour obtenir réparation. Cela peut se faire par voie d'action (en déclenchant des poursuites) ou par voie d'intervention (en se joignant à une procédure déjà engagée). L'assistance d'un avocat est essentielle pour chiffrer correctement le préjudice et défendre vos intérêts à l'audience."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Intervenez-vous en dehors du Havre ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Principalement devant le tribunal judiciaire du Havre et la cour d'appel de Rouen. Le cabinet se déplace également pour les affaires nécessitant une postulation hors ressort, notamment en matière criminelle ou lorsqu'un client du Havre est poursuivi dans une autre juridiction."
+        }
+      }
+    ]
+  }
+  </script>
   
 
 </head>
@@ -78,9 +136,9 @@
       <nav class="space-x-6 hidden md:block">
         <a href="#accueil" class="nav-link hover:text-red-500 transition">Accueil</a>
         <a href="#droit-penal" class="nav-link hover:text-red-500 transition">Droit pénal</a>
-        <a href="#droit-famille" class="nav-link hover:text-red-500 transition">Famille</a>
-        <a href="#equipe" class="nav-link hover:text-red-500 transition">Avocate</a>
+        <a href="#equipe" class="nav-link hover:text-red-500 transition">À propos</a>
         <a href="#honoraires" class="nav-link hover:text-red-500 transition">Honoraires</a>
+        <a href="#faq" class="nav-link hover:text-red-500 transition">FAQ</a>
         <a href="#contact" class="nav-link hover:text-red-500 transition">Contact</a>
       </nav>
       <div class="flex items-center space-x-4">
@@ -95,9 +153,9 @@
     <nav id="mobile-menu" class="mobile-menu flex-col space-y-4 px-6 py-6 bg-gray-900 md:hidden">
       <a href="#accueil" class="hover:text-red-500 transition">Accueil</a>
       <a href="#droit-penal" class="hover:text-red-500 transition">Droit pénal</a>
-      <a href="#droit-famille" class="hover:text-red-500 transition">Famille</a>
-      <a href="#equipe" class="hover:text-red-500 transition">Avocate</a>
+      <a href="#equipe" class="hover:text-red-500 transition">À propos</a>
       <a href="#honoraires" class="hover:text-red-500 transition">Honoraires</a>
+      <a href="#faq" class="hover:text-red-500 transition">FAQ</a>
       <a href="#contact" class="hover:text-red-500 transition">Contact</a>
       <a href="tel:0652967179" class="hover:text-red-500 transition">06 52 96 71 79</a>
     </nav>
@@ -108,75 +166,56 @@
     <div class="parallax-bg" data-parallax="0.5" style="background-image: url('img/background1.jpg');"></div>
     <div class="parallax-overlay">
       <div class="bg-black bg-opacity-70 p-8 md:p-12 rounded-xl max-w-3xl">
-        <h1 class="text-3xl md:text-5xl font-bold mb-6 text-white">Défendre, c'est aller au fond, sans détour ni faux-semblant.</h1>
-        <p class="text-lg text-gray-300 mb-8">Avocate pénaliste au Havre, j'interviens dans des dossiers correctionnels et criminels. Défense de mis en cause ou de victimes.</p>
+        <h1 class="text-3xl md:text-5xl font-bold mb-4 text-white">Avocate pénaliste au Havre</h1>
+        <p class="text-xl text-gray-200 mb-4 italic">« Défendre, c'est aller au fond, sans détour ni faux-semblant. »</p>
+        <p class="text-lg text-gray-300 mb-8">Me Anne-Sophie Noël, inscrite au Barreau du Havre, intervient devant toutes les juridictions pénales en correctionnelle comme en assises — défense des mis en cause comme des parties civiles.</p>
         <a href="#contact" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">Intervention urgente</a>
       </div>
     </div>
   </section>
 
-  <!-- Vision Section (fond simple) -->
-  <section id="vision" class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-6">Ma vision de la défense</h2>
-      <p class="mb-4">Avocate au pénal, j'interviens devant toutes les juridictions répressives, en première instance comme en appel. Je défends des personnes physiques ou morales, mises en cause ou victimes. Mon approche repose sur la stratégie, l'écoute, et l'exigence.</p>
-      <p class="mb-4">Mon cabinet prend en charge des affaires complexes, sensibles, parfois urgentes, avec un même souci de rigueur et de précision. Je ne promets pas l'impossible, mais je m'engage pleinement à vous accompagner dans chaque étape de la procédure.</p>
-      <p class="mb-4">La défense n'est pas un discours : c'est un travail, une présence, une stratégie. Chaque client est écouté, conseillé, et défendu avec sérieux.</p>
-    </div>
-  </section>
+  <!-- DROIT PENAL - section phare -->
+  <section id="droit-penal" class="bg-gray-900 px-6 py-16 text-gray-100" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4 text-center">Droit pénal au Havre</h2>
+      <p class="text-gray-300 text-center mb-10 max-w-2xl mx-auto">Défense devant toutes les juridictions pénales — garde à vue, correctionnelle, assises, instruction, application des peines.</p>
 
-  <!-- Appel à action (fond simple) -->
-  <section class="bg-amber-50 text-gray-900 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-semibold mb-4">Besoin d'un avocat pénaliste ?</h2>
-      <p class="mb-6 text-gray-700">Contactez le cabinet pour une intervention urgente ou une consultation.</p>
-      <a href="#contact" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">Prendre contact</a>
-    </div>
-  </section>
+      <div class="space-y-4 mb-12 text-gray-300 max-w-3xl mx-auto">
+        <p>Avocate pénaliste au Havre, j'interviens dans des dossiers correctionnels et criminels, en première instance comme en appel. J'assiste les mis en cause dès la garde à vue et accompagne les victimes constituées parties civiles pour obtenir réparation du préjudice subi.</p>
+        <p>Mon approche repose sur la stratégie, l'écoute et la rigueur : chaque dossier est préparé avec précision — étude attentive de la procédure, identification des vices, construction d'une défense cohérente. Je ne promets pas l'impossible, mais je m'engage pleinement sur chaque étape.</p>
+        <p>Le cabinet prend en charge des affaires complexes, sensibles, parfois urgentes, avec un même souci de précision. Joignable 7j/7 pour les interventions urgentes (garde à vue, déferrement, comparution immédiate).</p>
+      </div>
 
-  <!-- DROIT PENAL - Section avec Parallax -->
-  <section id="droit-penal" class="parallax-section px-6 py-16 text-gray-100" data-aos="fade-up" data-aos-duration="1000">
-    <div class="parallax-bg" data-parallax="0.3" style="background-image: url('img/background2.jpg'); filter: brightness(0.25);"></div>
-    <div class="parallax-overlay max-w-5xl mx-auto">
-      <h2 class="text-3xl font-bold mb-4 text-center">Droit pénal</h2>
-      <p class="text-gray-400 text-center mb-10 max-w-2xl mx-auto">Avocat pénaliste au Havre, j'assure votre défense devant toutes les juridictions pénales.</p>
-      
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Carte 1 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+        <a href="pages/droitPenal.html#garde-a-vue" class="block bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Garde à vue</h3>
-          <p class="text-gray-300 text-sm">Assistance dès les premières heures de garde à vue. Présence lors des auditions, confrontation et interrogatoires.</p>
-        </div>
-        
-        <!-- Carte 2 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+          <p class="text-gray-300 text-sm">Assistance dès les premières heures de garde à vue. Présence lors des auditions, confrontations et interrogatoires.</p>
+        </a>
+
+        <a href="pages/droitPenal.html#correctionnel" class="block bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Tribunal correctionnel</h3>
-          <p class="text-gray-300 text-sm">Défense devant le tribunal pour toutes infractions correctionnelles : vol, violence, escroquerie, stupéfiants, etc.</p>
-        </div>
-        
-        <!-- Carte 3 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+          <p class="text-gray-300 text-sm">Défense pour toutes infractions correctionnelles : vol, violences, escroquerie, stupéfiants, violences conjugales.</p>
+        </a>
+
+        <a href="pages/droitPenal.html#assises" class="block bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Cour d'assises</h3>
           <p class="text-gray-300 text-sm">Représentation et défense devant la cour d'assises pour les crimes les plus graves.</p>
-        </div>
-        
-        <!-- Carte 4 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+        </a>
+
+        <a href="pages/droitPenal.html#instruction" class="block bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Instruction</h3>
-          <p class="text-gray-300 text-sm">Assistance devant le juge d'instruction tout au long de la procédure d'instruction.</p>
-        </div>
-        
-        <!-- Carte 5 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
-          <h3 class="text-xl font-semibold mb-3 text-red-500">Sortie de prison</h3>
-          <p class="text-gray-300 text-sm">Demande de libération conditionnelle, aménagement de peine, bracelet électronique, assignation à résidence.</p>
-        </div>
-        
-        <!-- Carte 6 -->
-        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+          <p class="text-gray-300 text-sm">Assistance devant le juge d'instruction tout au long de la procédure : interrogatoires, confrontations, demandes d'actes.</p>
+        </a>
+
+        <a href="pages/droitPenal.html#amenagement-peine" class="block bg-gray-900 p-6 rounded-lg card-hover">
+          <h3 class="text-xl font-semibold mb-3 text-red-500">Aménagement de peine</h3>
+          <p class="text-gray-300 text-sm">Libération conditionnelle, DDSE (bracelet électronique), semi-liberté, placement extérieur, assignation à résidence.</p>
+        </a>
+
+        <a href="pages/droitPenal.html#partie-civile" class="block bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Partie civile</h3>
-          <p class="text-gray-300 text-sm">Représentation des victimes pour faire valoir leurs droits et obtenir réparation du préjudice.</p>
-        </div>
+          <p class="text-gray-300 text-sm">Représentation des victimes pour faire valoir leurs droits, obtenir réparation du préjudice et suivre la procédure.</p>
+        </a>
       </div>
       
       <div class="mt-10 bg-gray-900 p-6 rounded-lg">
@@ -196,52 +235,19 @@
           </div>
         </div>
       </div>
+
+      <div class="mt-10 text-center">
+        <a href="pages/droitPenal.html" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">En savoir plus sur le droit pénal</a>
+      </div>
     </div>
   </section>
 
-  <!-- DROIT DE LA FAMILLE (fond simple) -->
-  <section id="droit-famille" class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
-    <div class="max-w-5xl mx-auto">
-      <h2 class="text-3xl font-bold mb-4 text-center">Droit de la famille</h2>
-      <p class="text-gray-400 text-center mb-10 max-w-2xl mx-auto">Divorce, séparation, autorité parentale, pension alimentaire et successions.</p>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div class="bg-gray-800 p-6 rounded-lg card-hover">
-          <h3 class="text-xl font-semibold mb-3">Divorce</h3>
-          <ul class="text-gray-300 text-sm space-y-1">
-            <li>• Divorce par consentement mutuel</li>
-            <li>• Divorce contentieux</li>
-            <li>• Divorce accéléré</li>
-          </ul>
-        </div>
-        
-        <div class="bg-gray-800 p-6 rounded-lg card-hover">
-          <h3 class="text-xl font-semibold mb-3">Séparation</h3>
-          <ul class="text-gray-300 text-sm space-y-1">
-            <li>• Autorité parentale</li>
-            <li>• Résidence de l'enfant</li>
-            <li>• Pension alimentaire</li>
-          </ul>
-        </div>
-        
-        <div class="bg-gray-800 p-6 rounded-lg card-hover">
-          <h3 class="text-xl font-semibold mb-3">Successions</h3>
-          <ul class="text-gray-300 text-sm space-y-1">
-            <li>• Succession simple</li>
-            <li>• Partage successoral</li>
-            <li>• Liquidation régime matrimonial</li>
-          </ul>
-        </div>
-        
-        <div class="bg-gray-800 p-6 rounded-lg card-hover">
-          <h3 class="text-xl font-semibold mb-3">Protection des majeurs</h3>
-          <ul class="text-gray-300 text-sm space-y-1">
-            <li>• Tutelle</li>
-            <li>• Curatelle</li>
-            <li>• Sauvegarde de justice</li>
-          </ul>
-        </div>
-      </div>
+  <!-- DROIT DE LA FAMILLE - domaine secondaire -->
+  <section id="droit-famille" class="bg-gray-900 text-gray-100 px-6 py-12" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-2xl font-bold mb-4">Autres domaines d'intervention</h2>
+      <p class="text-gray-300 mb-6 max-w-2xl mx-auto">Le cabinet intervient également en <strong>droit de la famille</strong> : divorce, séparation, autorité parentale, pensions alimentaires, successions et protection des majeurs.</p>
+      <a href="pages/droitFamille.html" class="inline-block text-red-500 hover:text-red-400 transition font-semibold">En savoir plus sur le droit de la famille →</a>
     </div>
   </section>
 
@@ -302,6 +308,46 @@
           <h3 class="text-xl font-semibold mb-3 text-red-500">Aide juridictionnelle</h3>
           <p class="text-gray-300 text-sm mb-3">Le cabinet accepte les dossiers relevant de l'aide juridictionnelle.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-2 text-center">Questions fréquentes</h2>
+      <p class="text-gray-400 text-center mb-10">Les questions que l'on me pose le plus souvent en droit pénal.</p>
+
+      <div class="space-y-4">
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Quand dois-je contacter un avocat pénaliste ?</summary>
+          <p class="mt-4 text-gray-300">Le plus tôt possible. Dès la garde à vue, vous avez droit à l'assistance d'un avocat — ses conseils lors des premières auditions peuvent déterminer la suite de la procédure. Si vous êtes convoqué par un officier de police judiciaire (COPJ), par le tribunal ou par un juge d'instruction, contactez un avocat avant votre audition pour préparer votre défense.</p>
+        </details>
+
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Combien coûte un avocat pénaliste ?</summary>
+          <p class="mt-4 text-gray-300">Les honoraires dépendent de la complexité du dossier, du temps à y consacrer et des juridictions concernées. Ils sont fixés d'un commun accord lors du premier rendez-vous et peuvent prendre la forme d'un forfait ou d'un taux horaire. Le cabinet accepte également les dossiers relevant de l'<a href="#honoraires" class="text-red-500 hover:underline">aide juridictionnelle</a>.</p>
+        </details>
+
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Que se passe-t-il si je n'ai pas d'avocat en garde à vue ?</summary>
+          <p class="mt-4 text-gray-300">Vous pouvez légalement être auditionné sans avocat, mais c'est fortement déconseillé. Sans conseil, vous risquez de fournir des éléments qui seront ensuite retenus contre vous. Demandez systématiquement l'assistance d'un avocat dès votre placement en garde à vue — si vous n'en avez pas, un avocat commis d'office sera désigné.</p>
+        </details>
+
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Puis-je demander un aménagement de peine ?</summary>
+          <p class="mt-4 text-gray-300">Oui, sous conditions. Selon la durée de la peine prononcée et votre situation (emploi, logement, suivi médical, charges familiales), vous pouvez solliciter une détention à domicile sous surveillance électronique (DDSE), une semi-liberté, un placement extérieur ou une libération conditionnelle. Ces demandes se plaident devant le juge de l'application des peines (JAP) et méritent une préparation rigoureuse.</p>
+        </details>
+
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Comment constituer une partie civile en tant que victime ?</summary>
+          <p class="mt-4 text-gray-300">Si vous avez subi un préjudice du fait d'une infraction, vous pouvez vous constituer partie civile pour obtenir réparation. Cela peut se faire par voie d'action (en déclenchant des poursuites) ou par voie d'intervention (en se joignant à une procédure déjà engagée). L'assistance d'un avocat est essentielle pour chiffrer correctement le préjudice et défendre vos intérêts à l'audience.</p>
+        </details>
+
+        <details class="bg-gray-800 rounded-lg p-6">
+          <summary class="font-semibold text-lg text-red-500 cursor-pointer">Intervenez-vous en dehors du Havre ?</summary>
+          <p class="mt-4 text-gray-300">Principalement devant le tribunal judiciaire du Havre et la cour d'appel de Rouen. Le cabinet se déplace également pour les affaires nécessitant une postulation hors ressort, notamment en matière criminelle ou lorsqu'un client du Havre est poursuivi dans une autre juridiction.</p>
+        </details>
       </div>
     </div>
   </section>
