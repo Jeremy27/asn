@@ -33,9 +33,12 @@ body.theme-light-a .bg-gray-800 { background-color: var(--surface-soft); }
 /* Hero panel : translucide bleu nuit (pas noir) — garde le drama */
 body.theme-light-a .bg-black { background-color: rgba(15, 28, 47, var(--tw-bg-opacity, 1)); }
 
-/* CTA "urgents" (red-800) : restent rouges, mais en bordeaux mat */
-body.theme-light-a .bg-red-800 { background-color: var(--urgent); }
+/* CTA "urgents" (red-800) : restent rouges, mais en bordeaux mat. Texte blanc forcé. */
+body.theme-light-a .bg-red-800 { background-color: var(--urgent); color: #fff; }
 body.theme-light-a .hover\:bg-red-700:hover { background-color: var(--urgent-hover); }
+body.theme-light-a .bg-red-800.text-white,
+body.theme-light-a a.bg-red-800,
+body.theme-light-a button.bg-red-800 { color: #fff; }
 
 /* Step number du processus : pas urgent, juste un repère → primary blue */
 body.theme-light-a #processus .bg-red-800 { background-color: var(--primary); }

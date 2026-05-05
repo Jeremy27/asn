@@ -14,9 +14,9 @@ body.theme-light-b {
   --line: #E5DCC8;
   --line-soft: #ECE5D4;
   --primary: #0F1922;       /* charcoal noir bleuté pour h1/h2/nav */
-  --gold: #9B7A3B;          /* or vieilli mat pour accents (titres FAQ, liens) */
-  --gold-hover: #B5904A;
-  --gold-soft: #B89456;
+  --gold: #6F5224;          /* or vieilli mat — assombri pour AA sur fond crème */
+  --gold-hover: #4F3B17;
+  --gold-soft: #856332;
   --urgent: #8B1F26;
   --urgent-hover: #6F1820;
 
@@ -32,9 +32,12 @@ body.theme-light-b .bg-gray-800 { background-color: var(--surface-soft); }
 /* Hero panel : charcoal chaud translucide */
 body.theme-light-b .bg-black { background-color: rgba(26, 20, 16, var(--tw-bg-opacity, 1)); }
 
-/* CTA "urgents" (red-800) : bordeaux profond */
-body.theme-light-b .bg-red-800 { background-color: var(--urgent); }
+/* CTA "urgents" (red-800) : bordeaux profond. Texte blanc forcé. */
+body.theme-light-b .bg-red-800 { background-color: var(--urgent); color: #fff; }
 body.theme-light-b .hover\:bg-red-700:hover { background-color: var(--urgent-hover); }
+body.theme-light-b .bg-red-800.text-white,
+body.theme-light-b a.bg-red-800,
+body.theme-light-b button.bg-red-800 { color: #fff; }
 
 /* Step number du processus : pas urgent → primary charcoal */
 body.theme-light-b #processus .bg-red-800 { background-color: var(--primary); }

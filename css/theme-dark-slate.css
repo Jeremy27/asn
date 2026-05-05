@@ -31,9 +31,13 @@ body.theme-dark-slate .bg-gray-800 { background-color: var(--surface-soft); }
 /* Hero panel : noir bleuté très sombre, presque opaque */
 body.theme-dark-slate .bg-black { background-color: rgba(5, 8, 14, var(--tw-bg-opacity, 1)); }
 
-/* CTA "urgents" (red-800) → crème plein. Texte sombre forcé (voir hero-call). */
+/* CTA "urgents" (red-800) → crème plein. Texte sombre forcé. */
 body.theme-dark-slate .bg-red-800 { background-color: var(--cream); color: var(--bg); }
 body.theme-dark-slate .hover\:bg-red-700:hover { background-color: var(--cream-hover); }
+/* Spécificité plus haute pour battre l'override .text-white */
+body.theme-dark-slate .bg-red-800.text-white,
+body.theme-dark-slate a.bg-red-800,
+body.theme-dark-slate button.bg-red-800 { color: var(--bg); }
 
 /* Step number du processus : pas urgent → surface-soft + texte doré */
 body.theme-dark-slate #processus .bg-red-800 {
