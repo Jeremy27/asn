@@ -14,9 +14,11 @@ function clearConsent() {
   catch (e) {}
 }
 
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 document.addEventListener('DOMContentLoaded', () => {
-  if (typeof AOS !== 'undefined') AOS.init();
-  initParallax();
+  if (typeof AOS !== 'undefined' && !prefersReducedMotion) AOS.init();
+  if (!prefersReducedMotion) initParallax();
   initMobileMenu();
   initCookieBanner();
   initMapPlaceholder();

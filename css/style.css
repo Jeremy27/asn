@@ -588,3 +588,37 @@ details[open] > summary::after {
 @media (min-width: 1024px) {
   .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* ============================================================
+   Reduced motion : désactive animations, parallax, hover transforms
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Parallax : image fixe (pas d'offset, transform neutralisé en JS aussi) */
+  .parallax-bg {
+    inset: 0;
+    transform: none !important;
+  }
+
+  /* AOS : contenu visible immédiatement */
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* Hover/active transforms */
+  .card-hover:hover,
+  .hero-call:hover,
+  .hero-call:focus-visible,
+  .urgence-call:hover,
+  .urgence-call:focus-visible,
+  .fab-call:hover,
+  .fab-call:focus-visible,
+  .fab-call:active { transform: none; }
+}
