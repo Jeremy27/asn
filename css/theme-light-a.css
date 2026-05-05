@@ -125,11 +125,10 @@ body.theme-light-a .card-hover:hover {
 /* "Pourquoi" — cards à fond blanc avec bordure subtle */
 body.theme-light-a #pourquoi .bg-gray-900 { border: 1px solid var(--line); }
 
-/* "Honoraires" parallax : on garde le bg image sombre, mais cards en blanc opaque */
-body.theme-light-a #honoraires .bg-gray-800 {
-  background-color: rgba(255, 255, 255, .96);
-  border: 1px solid var(--line);
-}
+/* "Honoraires" teaser parallax : fond image sombre → texte clair (h2 sans classe inclus) */
+body.theme-light-a #honoraires { color: #fff; }
+body.theme-light-a #honoraires .text-gray-300 { color: #d8d2c4; }
+body.theme-light-a #honoraires .text-gray-400 { color: #b8b2a3; }
 
 /* ----- FAQ ----- */
 body.theme-light-a details.bg-gray-800 {

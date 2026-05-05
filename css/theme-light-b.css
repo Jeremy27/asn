@@ -106,10 +106,11 @@ body.theme-light-b .card-hover:hover {
 }
 
 body.theme-light-b #pourquoi .bg-gray-900 { border: 1px solid var(--line); }
-body.theme-light-b #honoraires .bg-gray-800 {
-  background-color: rgba(251, 250, 247, .96);
-  border: 1px solid var(--line);
-}
+
+/* "Honoraires" teaser parallax : fond image sombre → texte clair (h2 sans classe inclus) */
+body.theme-light-b #honoraires { color: #fff; }
+body.theme-light-b #honoraires .text-gray-300 { color: #d8cfb8; }
+body.theme-light-b #honoraires .text-gray-400 { color: #b8a98c; }
 
 /* Fade haut + bas honoraires (mêmes ratios qu'en light A) */
 body.theme-light-b #honoraires.parallax-section::after {
