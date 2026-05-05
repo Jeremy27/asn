@@ -7,15 +7,18 @@
   <meta name="description" content="Avocate pénaliste au Havre. Défense en garde à vue, tribunal correctionnel, cour d'assises, partie civile. Intervention urgente 7j/7 — cabinet au Havre.">
 
   <link rel="canonical" href="https://annesophienoel.fr/">
-  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-  <link rel="apple-touch-icon" href="img/favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="img/favicon-an-dark.svg">
+  <link rel="apple-touch-icon" href="img/favicon-an-dark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+  <link href="css/theme-light-a.css" rel="stylesheet">
+  <link href="css/theme-light-b.css" rel="stylesheet">
+  <link href="css/theme-dark-slate.css" rel="stylesheet">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#991b1b">
+  <meta name="theme-color" content="#1B2435">
 
   <meta property="og:title" content="Anne-Sophie Noël - Avocate pénaliste au Havre">
   <meta property="og:description" content="Avocate pénaliste au Havre. Défense en garde à vue, tribunal correctionnel, cour d'assises. Intervention urgente 7j/7.">
@@ -143,7 +146,18 @@
   
 
 </head>
-<body class="bg-gray-950 text-white">
+<body class="bg-gray-950 text-white theme-light-a">
+  <script>
+    /* Proto : anti-flash. Lit le thème sauvé avant le first paint. */
+    (function () {
+      try {
+        var t = localStorage.getItem('proto-theme') || 'light-a';
+        var classes = { 'light-a': 'theme-light-a', 'light-b': 'theme-light-b', 'dark-slate': 'theme-dark-slate' };
+        document.body.classList.remove('theme-light-a', 'theme-light-b', 'theme-dark-slate');
+        if (classes[t]) document.body.classList.add(classes[t]);
+      } catch (e) {}
+    })();
+  </script>
 
   <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
@@ -192,9 +206,63 @@
     <div class="parallax-overlay">
       <div class="bg-black bg-opacity-70 p-8 md:p-12 rounded-xl max-w-3xl">
         <h1 class="text-3xl md:text-5xl font-bold mb-4 text-white">Avocate pénaliste au Havre</h1>
-        <p class="text-xl text-gray-200 mb-4 italic">« Défendre, c'est aller au fond, sans détour ni faux-semblant. »</p>
         <p class="text-lg text-gray-300 mb-8">Me Anne-Sophie Noël, avocate au Barreau du Havre depuis 2017, intervient devant toutes les juridictions pénales en correctionnelle comme en assises — défense des mis en cause comme des parties civiles.</p>
-        <a href="#contact" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">Intervention urgente</a>
+
+        <div class="hero-cta-block">
+          <a href="tel:0652967179" class="hero-call" aria-label="Appeler le cabinet au 06 52 96 71 79">
+            <svg class="hero-call-icon" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3a1 1 0 0 1 1-1h2.153a1 1 0 0 1 .986.836l.74 4.435a1 1 0 0 1-.54 1.06l-1.548.773a11.037 11.037 0 0 0 6.105 6.105l.774-1.548a1 1 0 0 1 1.059-.54l4.435.74a1 1 0 0 1 .836.986V17a1 1 0 0 1-1 1h-2C7.82 18 2 12.18 2 5V3Z"/></svg>
+            <span class="hero-call-text">
+              <span class="hero-call-label">Joignable 7j/7 — appelez maintenant</span>
+              <span class="hero-call-number">06 52 96 71 79</span>
+            </span>
+          </a>
+          <a href="#contact" class="hero-secondary">ou écrire au cabinet →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGENCE GARDE À VUE - réflexes critiques + CTA appel -->
+  <section id="urgence" class="bg-gray-900 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-5xl mx-auto">
+      <div class="urgence-card">
+        <div class="urgence-header">
+          <span class="urgence-badge">Urgent — 24h/24</span>
+          <h2 class="urgence-title">En cas de garde à vue : 3 réflexes vitaux</h2>
+          <p class="urgence-subtitle">Si vous-même ou un proche venez d'être placé en garde à vue, ces réflexes peuvent déterminer la suite de l'affaire.</p>
+        </div>
+
+        <ol class="urgence-steps">
+          <li class="urgence-step">
+            <span class="urgence-step-num">1</span>
+            <div>
+              <h3>Gardez le silence</h3>
+              <p>Vous avez le droit absolu de ne pas répondre. Toute déclaration peut être retenue contre vous, même en dehors d'un interrogatoire formel.</p>
+            </div>
+          </li>
+          <li class="urgence-step">
+            <span class="urgence-step-num">2</span>
+            <div>
+              <h3>Demandez un avocat</h3>
+              <p>C'est un droit fondamental, dès la première heure. Si vous n'en avez pas, demandez un avocat commis d'office. Vous pouvez aussi nommer un avocat de votre choix.</p>
+            </div>
+          </li>
+          <li class="urgence-step">
+            <span class="urgence-step-num">3</span>
+            <div>
+              <h3>Appelez le cabinet</h3>
+              <p>Joignable 24h/24 pour intervenir en garde à vue, déferrement ou comparution immédiate. La coordination peut être faite par un proche.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="urgence-cta">
+          <a href="tel:0652967179" class="urgence-call" aria-label="Appeler le cabinet au 06 52 96 71 79">
+            <svg fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3a1 1 0 0 1 1-1h2.153a1 1 0 0 1 .986.836l.74 4.435a1 1 0 0 1-.54 1.06l-1.548.773a11.037 11.037 0 0 0 6.105 6.105l.774-1.548a1 1 0 0 1 1.059-.54l4.435.74a1 1 0 0 1 .836.986V17a1 1 0 0 1-1 1h-2C7.82 18 2 12.18 2 5V3Z"/></svg>
+            <span>06 52 96 71 79</span>
+          </a>
+          <p class="urgence-cta-note">Réponse rapide, jour comme nuit.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -289,7 +357,8 @@
   <!-- EQUIPE / AVOCATE (fond simple) -->
   <section id="equipe" class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-8 text-center">Votre avocate</h2>
+      <h2 class="text-3xl font-bold mb-4 text-center">Votre avocate</h2>
+      <p class="intro-quote">« Défendre, c'est aller au fond, sans détour ni faux-semblant. »</p>
 
       <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg">
         <div class="grid grid-cols-1 md:grid-cols-3">
@@ -521,6 +590,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/proto-switcher.js"></script>
 
 </body>
 </html>

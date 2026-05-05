@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Honoraires du cabinet d'avocate Anne-Sophie Noël au Havre. Transparence et accompagnement personnalisé.">
+  <meta name="description" content="Honoraires du cabinet d'avocate Anne-Sophie Noël au Havre. Grille tarifaire indicative et transparence totale sur les frais.">
   <title>Honoraires — Me Anne-Sophie Noël, avocate pénaliste au Havre</title>
   <link rel="canonical" href="https://annesophienoel.fr/honoraires/">
   <meta property="og:title" content="Honoraires — Me Anne-Sophie Noël, avocate pénaliste au Havre">
@@ -14,10 +14,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
   <link href="../css/style.css" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
-  <link rel="apple-touch-icon" href="../img/favicon.svg">
+  <link href="../css/theme-light-a.css" rel="stylesheet">
+  <link href="../css/theme-light-b.css" rel="stylesheet">
+  <link href="../css/theme-dark-slate.css" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon-an-dark.svg">
+  <link rel="apple-touch-icon" href="../img/favicon-an-dark.svg">
   <link rel="manifest" href="../manifest.json">
-  <meta name="theme-color" content="#991b1b">
+  <meta name="theme-color" content="#1B2435">
 
   <script type="application/ld+json">
   {
@@ -30,7 +33,18 @@
   }
   </script>
 </head>
-<body class="bg-gray-950 text-white">
+<body class="bg-gray-950 text-white theme-light-a">
+  <script>
+    /* Proto : anti-flash. Aligne le thème avec celui de la home. */
+    (function () {
+      try {
+        var t = localStorage.getItem('proto-theme') || 'light-a';
+        var classes = { 'light-a': 'theme-light-a', 'light-b': 'theme-light-b', 'dark-slate': 'theme-dark-slate' };
+        document.body.classList.remove('theme-light-a', 'theme-light-b', 'theme-dark-slate');
+        if (classes[t]) document.body.classList.add(classes[t]);
+      } catch (e) {}
+    })();
+  </script>
 
   <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
@@ -63,55 +77,112 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="bg-gray-900 px-6 py-16 text-center" data-aos="fade-up" data-aos-duration="1000">
+  <!-- Hero -->
+  <section class="bg-gray-900 px-6 py-12 text-center" data-aos="fade-up" data-aos-duration="1000">
     <span id="main-content" tabindex="-1" class="sr-only">Début du contenu</span>
     <div class="max-w-3xl mx-auto">
       <h1 class="text-3xl md:text-4xl font-bold mb-4 text-white">Honoraires</h1>
-      <p class="text-lg text-gray-300">Une transparence totale sur les frais de votre défense.</p>
+      <p class="text-lg text-gray-300">Une transparence totale sur le coût de votre défense. Le tarif final est convenu librement avec vous, et formalisé dans une convention écrite.</p>
     </div>
   </section>
 
-  <!-- Principes -->
-  <section class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-right" data-aos-duration="1000">
+  <!--
+    ============================================================
+    À VALIDER PAR ANNE-SOPHIE AVANT GO-LIVE
+    Les fourchettes ci-dessous sont des références marché
+    (province, ~7 ans de barreau, pénaliste). Anne-Sophie doit
+    confirmer ou ajuster chaque ligne avant publication.
+    ============================================================
+  -->
+
+  <!-- Grille tarifaire indicative -->
+  <section class="bg-gray-900 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-6">Nos honoraires</h2>
-      <p class="mb-4">Les honoraires sont fixés librement en fonction de la complexité de l'affaire, du temps passé et des compétences requises. Le cabinet s'engage à une totale transparence sur les frais.</p>
-      <p class="mb-4">Un devis détaillé vous sera remis lors du premier rendez-vous, afin que vous puissiez visualiser l'ensemble des coûts prévisionnels.</p>
+      <h2 class="text-3xl font-bold mb-3 text-center text-white">Grille tarifaire indicative</h2>
+      <p class="text-gray-400 text-center mb-10 max-w-2xl mx-auto">Ces fourchettes vous donnent un ordre de grandeur. Le tarif définitif dépend de la complexité du dossier, du temps prévisionnel et des juridictions concernées.</p>
+
+      <div class="honoraires-table">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Intervention</th>
+              <th scope="col">Fourchette indicative HT</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Premier rendez-vous (1h)</th>
+              <td>80 € à 150 €<span class="honoraires-note">Imputé sur les honoraires en cas de mandat</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Taux horaire</th>
+              <td>180 € à 250 €</td>
+            </tr>
+
+            <tr class="honoraires-section"><th colspan="2" scope="rowgroup">Pénal d'urgence</th></tr>
+            <tr>
+              <th scope="row">Garde à vue<span class="honoraires-note">Forfait : intervention, audition, conseil</span></th>
+              <td>500 € à 900 €</td>
+            </tr>
+            <tr>
+              <th scope="row">Comparution immédiate</th>
+              <td>1 200 € à 1 800 €</td>
+            </tr>
+
+            <tr class="honoraires-section"><th colspan="2" scope="rowgroup">Audiences correctionnelles</th></tr>
+            <tr>
+              <th scope="row">Procédure correctionnelle simple<span class="honoraires-note">Audience unique, dossier sans instruction</span></th>
+              <td>1 500 € à 3 500 €</td>
+            </tr>
+            <tr>
+              <th scope="row">Procédure correctionnelle avec instruction</th>
+              <td>3 000 € à 7 000 €</td>
+            </tr>
+
+            <tr class="honoraires-section"><th colspan="2" scope="rowgroup">Crime, peines, victimes</th></tr>
+            <tr>
+              <th scope="row">Cour d'assises<span class="honoraires-note">Selon ampleur du dossier : 8 000 € à 25 000 €+</span></th>
+              <td>Sur devis</td>
+            </tr>
+            <tr>
+              <th scope="row">Aménagement de peine (devant le JAP)</th>
+              <td>800 € à 2 000 €</td>
+            </tr>
+            <tr>
+              <th scope="row">Constitution de partie civile</th>
+              <td>À partir de 1 200 €</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="honoraires-disclaimer">Tous les montants s'entendent <strong>hors taxes</strong>. Les honoraires sont fixés librement avec le client (art. 10, loi du 31 décembre 1971). Une <strong>convention d'honoraires écrite</strong> est systématiquement remise au premier rendez-vous, conformément aux règles déontologiques du Conseil National des Barreaux.</p>
+      </div>
     </div>
   </section>
 
   <!-- Modalités -->
-  <section class="bg-gray-800 text-gray-100 px-6 py-16" data-aos="fade-left" data-aos-duration="1000">
+  <section class="bg-gray-800 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
       <h2 class="text-3xl font-bold mb-8 text-center">Modalités de facturation</h2>
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Honoraires au temps passé -->
-        <div class="bg-gray-900 p-6 rounded-lg">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Honoraires au temps passé</h3>
-          <p class="text-gray-300 mb-4">Pour les dossiers complexes nécessitant un suivi personnalisé, le cabinet facture le temps réellement passé sur votre dossier, sur la base d'un taux horaire.</p>
-          <p class="text-gray-400 text-sm">Le taux horaire vous sera communiqué lors du premier rendez-vous.</p>
+          <p class="text-gray-300">Pour les dossiers complexes nécessitant un suivi personnalisé, le cabinet facture le temps réellement passé sur le dossier, sur la base d'un taux horaire convenu en amont.</p>
         </div>
 
-        <!-- Honoraires Forfaits -->
-        <div class="bg-gray-900 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Honoraires forfaitaires</h3>
-          <p class="text-gray-300 mb-4">Pour certaines procédures standardisées, un honoraire forfaitaire peut être proposé. Ce montant couvre l'ensemble de l'intervention jusqu'à la fin de la procédure.</p>
-          <p class="text-gray-400 text-sm">Le forfait est adapté à la complexité prévisible du dossier.</p>
+          <p class="text-gray-300">Pour les procédures à périmètre prévisible (garde à vue, comparution immédiate, audience unique), un forfait global est proposé. Vous connaissez le coût total dès le départ.</p>
         </div>
 
-        <!-- Abonnement -->
-        <div class="bg-gray-900 p-6 rounded-lg">
-          <h3 class="text-xl font-semibold mb-3 text-red-500">Abonnement</h3>
-          <p class="text-gray-300 mb-4">Pour les entreprises ou les particuliers ayant des besoins récurrents, le cabinet propose des formules d'abonnement permettant d'anticiper les coûts juridiques.</p>
-        </div>
-
-        <!-- Résultat -->
-        <div class="bg-gray-900 p-6 rounded-lg">
+        <div class="bg-gray-900 p-6 rounded-lg card-hover">
           <h3 class="text-xl font-semibold mb-3 text-red-500">Honoraires de résultat</h3>
-          <p class="text-gray-300 mb-4">Dans certains dossiers, notamment en matière de préjudice corporel, un honoraire de résultat peut être convenu en complément d'un honoraire de base.</p>
-          <p class="text-gray-400 text-sm">Cette modalité est encadrée par les règles déontologiques du barreau.</p>
+          <p class="text-gray-300">Dans certains dossiers (notamment partie civile, indemnisation de préjudice), un honoraire de résultat peut être convenu en complément d'un honoraire de base, dans le cadre déontologique fixé par le CNB.</p>
+        </div>
+
+        <div class="bg-gray-900 p-6 rounded-lg card-hover">
+          <h3 class="text-xl font-semibold mb-3 text-red-500">Échelonnement</h3>
+          <p class="text-gray-300">Le paiement peut être échelonné sur la durée de la procédure, selon des modalités convenues d'un commun accord. Carte bancaire, virement et espèces acceptés.</p>
         </div>
       </div>
     </div>
@@ -120,33 +191,37 @@
   <!-- Aide juridictionnelle -->
   <section class="bg-gray-900 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-6">Aide juridictionnelle</h2>
-      <p class="mb-4">Le cabinet accepte les dossiers relevant de l'aide juridictionnelle totale ou partielle. Si vos revenus ne vous permettent pas de financer votre défense, vous pouvez bénéficier de cette aide de l'État.</p>
-      <p class="mb-4">N'hésitez pas à nous contacter pour vérifier votre éligibilité et vous accompagner dans vos démarches.</p>
+      <h2 class="text-3xl font-bold mb-6 text-center">Aide juridictionnelle</h2>
+      <p class="mb-4 text-gray-300">Le cabinet accepte les dossiers relevant de l'aide juridictionnelle, totale ou partielle. Si vos revenus sont inférieurs au plafond légal, l'État prend en charge tout ou partie de vos honoraires.</p>
+      <ul class="space-y-2 text-gray-300 mt-6">
+        <li>→ <a href="https://www.justice.fr/simulateurs/aide-juridictionnelle" target="_blank" rel="noopener" class="text-red-400 hover:underline">Simulateur d'éligibilité (justice.fr)</a></li>
+        <li>→ <a href="https://www.formulaires.service-public.gouv.fr/gf/cerfa_15626.do" target="_blank" rel="noopener" class="text-red-400 hover:underline">Formulaire Cerfa 15626 (téléchargement)</a></li>
+        <li>→ <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F18074" target="_blank" rel="noopener" class="text-red-400 hover:underline">Plus d'infos (service-public.gouv.fr)</a></li>
+      </ul>
     </div>
   </section>
 
   <!-- Frais annexes -->
   <section class="bg-gray-800 text-gray-100 px-6 py-16" data-aos="fade-up" data-aos-duration="1000">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl font-bold mb-6">Frais annexes</h2>
-      <p class="mb-4">Indépendamment des honoraires, certains frais peuvent s'ajouter au coût de votre défense :</p>
+      <h2 class="text-3xl font-bold mb-6 text-center">Frais annexes</h2>
+      <p class="mb-4 text-gray-300">Indépendamment des honoraires, certains frais peuvent s'ajouter au coût de votre défense :</p>
       <ul class="space-y-3 text-gray-300 ml-6 list-disc list-inside">
-        <li>Timbre fiscal (en cas de procédure)</li>
+        <li>Timbre fiscal (selon procédure)</li>
         <li>Honoraires d'huissier</li>
-        <li>Frais d'expertise</li>
-        <li>Frais de déplacement</li>
+        <li>Frais d'expertise (médicale, technique, comptable)</li>
+        <li>Frais de déplacement (déplacement hors ressort)</li>
       </ul>
-      <p class="mt-4 text-gray-400">Ces frais vous seront systématiquement communiqués et ne seront engagés qu'avec votre accord préalable.</p>
+      <p class="mt-4 text-gray-400 text-sm">Ces frais vous sont systématiquement communiqués avant engagement, et ne sont engagés qu'avec votre accord préalable.</p>
     </div>
   </section>
 
   <!-- Appel à action -->
-  <section class="bg-red-50 text-gray-900 px-6 py-16" data-aos="zoom-in" data-aos-duration="1000">
-    <div class="max-w-4xl mx-auto text-center">
-      <h2 class="text-2xl font-semibold mb-4">Vous souhaitez un devis ?</h2>
-      <p class="mb-6">Contactez le cabinet pour un premier échange.</p>
-      <a href="/#contact" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">Prendre contact</a>
+  <section class="bg-gray-900 text-gray-100 px-6 py-16 text-center" data-aos="fade-up" data-aos-duration="1000">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-2xl font-semibold mb-4">Une question sur les honoraires ?</h2>
+      <p class="mb-6 text-gray-300">Le premier rendez-vous est l'occasion de vous remettre un devis détaillé adapté à votre situation.</p>
+      <a href="/#contact" class="inline-block bg-red-800 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-2xl transition">Prendre rendez-vous</a>
     </div>
   </section>
 
@@ -162,6 +237,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="../js/main.js"></script>
+  <script src="../js/proto-switcher.js"></script>
 
 </body>
 </html>

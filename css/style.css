@@ -87,6 +87,22 @@ details[open] > summary::after {
 }
 .hero-gradient > .parallax-overlay { z-index: 2; }
 
+/* Fade haut + bas sur la section honoraires (bandes courtes, image bien visible au milieu) */
+#honoraires.parallax-section::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(31, 41, 55, 0.95) 0%,
+    transparent 12%,
+    transparent 88%,
+    rgba(17, 24, 39, 0.95) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+#honoraires.parallax-section > .parallax-overlay { z-index: 2; }
+
 .nav-link { position: relative; }
 .nav-link::after {
   content: ''; position: absolute; bottom: -2px; left: 0;
@@ -94,6 +110,254 @@ details[open] > summary::after {
   transition: width .3s ease;
 }
 .nav-link:hover::after { width: 100%; }
+
+/* Hero CTA — bloc d'appel */
+.hero-cta-block {
+  display: flex; flex-direction: column; align-items: center; gap: 1rem;
+}
+.hero-call {
+  display: inline-flex; align-items: center; gap: 1rem;
+  background: #991b1b; color: #fff;
+  padding: 1rem 1.75rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(220, 38, 38, .25);
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.hero-call:hover, .hero-call:focus-visible {
+  background: #b91c1c; transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(220, 38, 38, .35);
+  outline: 0;
+}
+.hero-call:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.hero-call-icon { width: 2.25rem; height: 2.25rem; flex-shrink: 0; }
+.hero-call-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.15; }
+.hero-call-label {
+  font-size: .75rem; font-weight: 500; letter-spacing: .08em;
+  text-transform: uppercase; opacity: .85;
+}
+.hero-call-number {
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
+  font-size: 1.875rem; font-weight: 700;
+  letter-spacing: .02em; margin-top: .2rem;
+}
+@media (max-width: 480px) {
+  .hero-call { padding: .875rem 1.25rem; gap: .75rem; }
+  .hero-call-icon { width: 1.75rem; height: 1.75rem; }
+  .hero-call-number { font-size: 1.5rem; }
+  .hero-call-label { font-size: .6875rem; }
+}
+.hero-secondary {
+  color: #d1d5db; text-decoration: none;
+  font-size: .9375rem;
+  border-bottom: 1px solid transparent;
+  transition: color .2s ease, border-color .2s ease;
+}
+.hero-secondary:hover, .hero-secondary:focus-visible {
+  color: #fff; border-bottom-color: #f87171; outline: 0;
+}
+
+/* Citation déplacée en exergue (section "Votre avocate") */
+.intro-quote {
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
+  font-style: italic; font-size: 1.25rem; text-align: center;
+  color: #d1d5db;
+  max-width: 36rem; margin: 0 auto 2rem;
+}
+
+/* FAB "Appeler" mobile (injecté en JS, visible < 768px) */
+.fab-call {
+  position: fixed; bottom: 1.25rem; right: 1.25rem; z-index: 90;
+  display: inline-flex; align-items: center; gap: .5rem;
+  background: #991b1b; color: #fff;
+  padding: .875rem 1.25rem;
+  border-radius: 9999px;
+  text-decoration: none; font-weight: 600; font-size: .9375rem;
+  box-shadow: 0 8px 25px rgba(220, 38, 38, .4), 0 4px 10px rgba(0, 0, 0, .35);
+  transition: background-color .2s ease, transform .15s ease;
+}
+.fab-call:hover, .fab-call:focus-visible {
+  background: #b91c1c; transform: scale(1.04); outline: 0;
+}
+.fab-call:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.fab-call:active { transform: scale(.96); }
+.fab-call svg { width: 1.25rem; height: 1.25rem; flex-shrink: 0; }
+@media (min-width: 768px) {
+  .fab-call { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-call, .fab-call { transition: none; }
+  .hero-call:hover, .fab-call:hover { transform: none; }
+}
+
+/* ============================================================
+   Section "Urgence garde à vue"
+   ============================================================ */
+.urgence-card {
+  background: rgba(168, 37, 43, .08);
+  border: 1px solid rgba(168, 37, 43, .25);
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+}
+.urgence-header { text-align: center; margin-bottom: 2.5rem; }
+.urgence-badge {
+  display: inline-block;
+  padding: .3rem .85rem;
+  background: #A8252B; color: #fff;
+  font-size: .7rem; font-weight: 700; letter-spacing: .12em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+.urgence-title {
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
+  font-size: 1.875rem; font-weight: 700;
+  margin-bottom: .75rem; line-height: 1.2;
+  color: #fff;
+}
+.urgence-subtitle {
+  max-width: 40rem; margin: 0 auto;
+  color: #d1d5db;
+}
+.urgence-steps {
+  list-style: none; padding: 0;
+  margin: 0 0 2rem;
+  display: grid; gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .urgence-steps { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+}
+.urgence-step { display: flex; align-items: flex-start; gap: 1rem; }
+.urgence-step-num {
+  flex-shrink: 0;
+  width: 2.5rem; height: 2.5rem;
+  border-radius: 50%;
+  background: #A8252B; color: #fff;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.25rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.urgence-step h3 {
+  font-size: 1.0625rem; font-weight: 600;
+  margin-bottom: .35rem;
+  color: #fff;
+}
+.urgence-step p {
+  font-size: .875rem; line-height: 1.55;
+  color: #d1d5db;
+}
+.urgence-cta {
+  text-align: center;
+  border-top: 1px solid rgba(168, 37, 43, .2);
+  padding-top: 1.75rem;
+}
+.urgence-call {
+  display: inline-flex; align-items: center; gap: .75rem;
+  background: #A8252B; color: #fff;
+  padding: 1.1rem 2rem;
+  border-radius: 1rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem; font-weight: 700;
+  letter-spacing: .02em;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(168, 37, 43, .25);
+  transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.urgence-call:hover, .urgence-call:focus-visible {
+  background: #8E1F25;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(168, 37, 43, .35);
+  outline: 0;
+}
+.urgence-call:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.urgence-call svg { width: 2rem; height: 2rem; flex-shrink: 0; }
+.urgence-cta-note {
+  margin-top: .75rem;
+  font-size: .875rem;
+  color: #9ca3af;
+}
+@media (max-width: 640px) {
+  .urgence-card { padding: 2rem 1.25rem; }
+  .urgence-call { font-size: 1.5rem; padding: 1rem 1.5rem; }
+  .urgence-call svg { width: 1.5rem; height: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .urgence-call { transition: none; }
+  .urgence-call:hover { transform: none; }
+}
+
+/* ============================================================
+   Page Honoraires — grille tarifaire
+   ============================================================ */
+.honoraires-table {
+  background: #1f2937;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid #374151;
+}
+.honoraires-table table {
+  width: 100%; border-collapse: collapse;
+}
+.honoraires-table thead th {
+  background: rgba(0, 0, 0, .25);
+  text-align: left;
+  padding: 1rem 1.25rem;
+  font-size: .7rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase;
+  color: #d1d5db;
+}
+.honoraires-table thead th:last-child { text-align: right; }
+.honoraires-table tbody th {
+  text-align: left;
+  padding: 1rem 1.25rem;
+  font-weight: 500;
+  color: #f3f4f6;
+  border-top: 1px solid rgba(255, 255, 255, .06);
+  vertical-align: top;
+}
+.honoraires-table tbody td {
+  text-align: right;
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  border-top: 1px solid rgba(255, 255, 255, .06);
+  vertical-align: top;
+  font-variant-numeric: tabular-nums;
+}
+.honoraires-table .honoraires-section th {
+  background: rgba(0, 0, 0, .15);
+  color: #f87171;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: .95rem; font-weight: 700;
+  padding-top: 1.25rem; padding-bottom: .85rem;
+  text-transform: none; letter-spacing: 0;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+}
+.honoraires-note {
+  display: block;
+  margin-top: .25rem;
+  font-size: .75rem; font-weight: 400;
+  color: #9ca3af;
+  white-space: normal;
+}
+.honoraires-disclaimer {
+  padding: 1.25rem;
+  font-size: .8125rem;
+  color: #9ca3af;
+  background: rgba(0, 0, 0, .15);
+  border-top: 1px solid rgba(255, 255, 255, .06);
+  line-height: 1.5;
+}
+@media (max-width: 640px) {
+  .honoraires-table thead th,
+  .honoraires-table tbody th,
+  .honoraires-table tbody td {
+    padding: .85rem .9rem;
+    font-size: .875rem;
+  }
+  .honoraires-table tbody td { white-space: normal; }
+}
 
 /* Bannière cookies */
 .cookie-banner {
