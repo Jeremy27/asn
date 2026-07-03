@@ -97,7 +97,7 @@ function initCookieBanner() {
   banner.setAttribute('aria-label', 'Consentement aux cookies');
   banner.innerHTML = `
     <div class="cookie-banner-inner">
-      <p>Ce site utilise Google Maps qui dépose des cookies tiers lors de l'affichage de la carte. Aucun autre traceur n'est utilisé. Plus d'infos dans notre <a href="/pages/confidentialite.html">politique de confidentialité</a>.</p>
+      <p>Ce site utilise Google Maps qui dépose des cookies tiers lors de l'affichage de la carte. Aucun autre traceur n'est utilisé. Plus d'infos dans notre <a href="/confidentialite/">politique de confidentialité</a>.</p>
       <div class="cookie-banner-actions">
         <button type="button" data-cookie-accept>Accepter</button>
         <button type="button" data-cookie-refuse>Refuser</button>
